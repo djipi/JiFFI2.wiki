@@ -9,7 +9,7 @@ It is recommended to install the [Qt Visual Studio Tools](https://marketplace.vi
 # crc32
 https://lxp32.github.io/docs/a-simple-example-crc32-calculation<br>
 CRC32 function for crc calculation.<br>
-For convenience a library is provided: [crc32.zip](https://github.com/djipi/JiFFI2/files/9410452/crc32.zip)
+For convenience a library is provided: [crc32.zip](https://github.com/user-attachments/files/16038830/crc32.zip)
 
 # elf
 https://github.com/HowJnB/libelf<br>
