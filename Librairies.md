@@ -23,5 +23,4 @@ COFF header library used to manipulate the format.
 # xml
 https://github.com/leethomason/tinyxml2.git<br>
 Used to manipulate the XML configuration file. tinyxml2 8.0.0 library is used.<br>
-For convenience a library is provided: [tinyxml2-8.0.0.zip](https://github.com/djipi/JiFFI2/files/9410459/tinyxml2-8.0.0.zip)
- 
+For convenience a library is provided: [tinyxml2-10.0.0.zip](https://github.com/user-attachments/files/16038807/tinyxml2-10.0.0.zip)
