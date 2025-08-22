@@ -6,11 +6,6 @@ It is recommended to install Qt using the [Qt Online Installer](https://www.qt.i
 #### Visual Studio
 It is recommended to install the [Qt Visual Studio Tools](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.QtVisualStudioTools-19123)
 
-# crc32
-https://lxp32.github.io/docs/a-simple-example-crc32-calculation<br>
-CRC32 function for crc calculation.<br>
-For convenience a library is provided: [crc32.zip](https://github.com/user-attachments/files/16038830/crc32.zip)
-
 # elf
 https://github.com/HowJnB/libelf<br>
 ELF object file access library. Version 0.8.13 is used.<br>
