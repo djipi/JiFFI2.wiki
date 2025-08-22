@@ -4,5 +4,3 @@ For convenience, the Visual Studio project uses Windows environment variables fo
 Point on the libelf library.
 ### TINYXMLDIR
 Point on the tinyxml2 library.
-### CRC32DIR
-Point on the CRC32 library.
